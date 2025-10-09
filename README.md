@@ -87,7 +87,11 @@ billpay/
    AWS_SECRET_ACCESS_KEY=your-aws-secret-access-key
    AWS_REGION=us-west-2
    AWS_S3_BUCKET_NAME=your-s3-bucket-name
+
+   # MongoDB Atlas Configuration
+   MONGODB_ATLAS_URI=mongodb+srv://<username>:<password>@cluster0.pwehlow.mongodb.net/<dbname>?retryWrites=true&w=majority
    ```
+   npm install
 
 4. **Start Development Server**
    ```bash
