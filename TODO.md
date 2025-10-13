@@ -1,0 +1,9 @@
+- [x] Implement Firebase Authentication as blackbox service
+- [x] Add Firebase JWT token verification middleware
+- [x] Secure all Firebase routes with JWT authentication
+- [x] Store Firebase UID and email in MongoDB User collection
+- [x] Use MongoDB Atlas for bill metadata and categories
+- [x] Use AWS S3 for file storage with secure signed URLs
+- [x] Update frontend API service to use Firebase JWT tokens
+- [x] Add robust error handling for auth failures
+- [x] Test server startup and basic functionality
